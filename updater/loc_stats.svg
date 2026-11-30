@@ -20,20 +20,20 @@
     
     <g transform="translate(0, 30)">
       <text x="0" y="0" class="stat-label">Total Lines of Code</text>
-      <text x="0" y="20" class="stat-value">58,211</text>
+      <text x="0" y="20" class="stat-value">58,190</text>
     </g>
     
     <g transform="translate(0, 70)">
       <text x="0" y="0" class="stat-label">Language Distribution</text>
       <g transform="translate(0, 15)">
-        <rect x="0" y="0" width="152.70103588668806" height="8" fill="#3776AB" rx="2"/>
-      <rect x="152.70103588668806" y="0" width="77.09307519197404" height="8" fill="#555555" rx="2"/>
-      <rect x="229.7941110786621" y="0" width="34.95490543024514" height="8" fill="#A8B9CC" rx="2"/>
-      <rect x="264.74901650890723" y="0" width="34.142000652797584" height="8" fill="#E34C26" rx="2"/>
-      <rect x="298.89101716170484" y="0" width="33.92314167425401" height="8" fill="#F7DF1E" rx="2"/>
-      <rect x="332.81415883595884" y="0" width="20.525845630550926" height="8" fill="#563D7C" rx="2"/>
-      <rect x="353.34000446650975" y="0" width="16.992836405490372" height="8" fill="#F34B7D" rx="2"/>
-      <rect x="370.33284087200013" y="0" width="15.78129563140987" height="8" fill="#F05138" rx="2"/>
+        <rect x="0" y="0" width="152.75614366729678" height="8" fill="#3776AB" rx="2"/>
+      <rect x="152.75614366729678" y="0" width="77.12089706135075" height="8" fill="#555555" rx="2"/>
+      <rect x="229.87704072864753" y="0" width="34.96752019247293" height="8" fill="#A8B9CC" rx="2"/>
+      <rect x="264.84456092112043" y="0" width="33.9901185770751" height="8" fill="#E34C26" rx="2"/>
+      <rect x="298.83467949819556" y="0" width="33.93538408661282" height="8" fill="#F7DF1E" rx="2"/>
+      <rect x="332.7700635848084" y="0" width="20.53325313627771" height="8" fill="#563D7C" rx="2"/>
+      <rect x="353.3033167210861" y="0" width="16.99896889499914" height="8" fill="#F34B7D" rx="2"/>
+      <rect x="370.30228561608527" y="0" width="15.786990891905827" height="8" fill="#F05138" rx="2"/>
       </g>
     </g>
     
@@ -64,7 +64,7 @@
       <circle cx="5" cy="6" r="5" fill="#E34C26"/>
       <text x="15" y="10" class="lang-name">HTML</text>
       <text x="280" y="10" class="lang-percent" text-anchor="end">7.5%</text>
-      <text x="440" y="10" class="lang-lines" text-anchor="end">4.4K lines</text>
+      <text x="440" y="10" class="lang-lines" text-anchor="end">4.3K lines</text>
     </g>
 
     <g transform="translate(0, 100)">
