@@ -1,24 +1,24 @@
 {
-  "last_update": "2026-12-14T11:34:09.597617",
+  "last_update": "2026-12-15T17:38:45.261887",
   "languages": {
-    "JSON": 592,
-    "C++": 2174,
-    "Java": 1718,
-    "Python": 19536,
-    "Rust": 164,
-    "SQL": 171,
-    "JavaScript": 4340,
-    "Markdown": 9863,
-    "HTML": 4347,
-    "C": 4472,
+    "Markdown": 13807,
+    "HTML": 4614,
+    "YAML": 1355,
+    "Python": 35928,
+    "Shell": 2461,
+    "JavaScript": 4408,
+    "JSON": 2124,
     "Kotlin": 1204,
     "XML": 483,
-    "YAML": 1355,
-    "Shell": 1817,
+    "C": 4472,
+    "C++": 2174,
+    "SQL": 171,
+    "CSS": 2724,
+    "TypeScript": 7854,
+    "Rust": 164,
     "Swift": 2019,
-    "CSS": 2626,
-    "TypeScript": 1309
+    "Java": 1718
   },
-  "total_lines": 58190,
-  "repos_processed": 34
+  "total_lines": 87680,
+  "repos_processed": 35
 }
